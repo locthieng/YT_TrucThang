@@ -1,0 +1,1126 @@
+{
+ "source": {
+  "title": "How a Helicopter Works (Bell 407)",
+  "creator": "Animagraffs / Jacob O'Neal",
+  "youtube_id": "u1lU64CG8p8",
+  "duration_seconds": 3329.5,
+  "frame_size": [
+   1280,
+   720
+  ],
+  "sampling_seconds": 10,
+  "note": "Frame lấy từ bản nén 720p CRF 26; không có audio/transcript"
+ },
+ "sections": [
+  {
+   "id": "intro",
+   "start": "0:00",
+   "start_seconds": 0,
+   "title": "Mở đầu, lướt toàn bộ hệ thống"
+  },
+  {
+   "id": "exterior",
+   "start": "2:00",
+   "start_seconds": 120,
+   "title": "Ngoại thất, thông số, cảnh bay"
+  },
+  {
+   "id": "airframe",
+   "start": "3:20",
+   "start_seconds": 200,
+   "title": "Khung thân, vỏ, đuôi"
+  },
+  {
+   "id": "engine",
+   "start": "4:30",
+   "start_seconds": 270,
+   "title": "Động cơ turboshaft"
+  },
+  {
+   "id": "gear_freewheel",
+   "start": "9:40",
+   "start_seconds": 580,
+   "title": "Giảm tốc, autorotation, freewheeling unit"
+  },
+  {
+   "id": "transmission",
+   "start": "13:50",
+   "start_seconds": 830,
+   "title": "Rotor brake, transmission, mast"
+  },
+  {
+   "id": "tail_drive",
+   "start": "17:10",
+   "start_seconds": 1030,
+   "title": "Trục truyền động đuôi, quạt làm mát"
+  },
+  {
+   "id": "fuel",
+   "start": "20:00",
+   "start_seconds": 1200,
+   "title": "Bình nhiên liệu"
+  },
+  {
+   "id": "rotor_aero",
+   "start": "20:30",
+   "start_seconds": 1230,
+   "title": "Khí động học main rotor"
+  },
+  {
+   "id": "rotor_hub",
+   "start": "28:50",
+   "start_seconds": 1730,
+   "title": "Hub, yoke, bearing, blade"
+  },
+  {
+   "id": "swashplate",
+   "start": "32:40",
+   "start_seconds": 1960,
+   "title": "Swashplate, pitch link"
+  },
+  {
+   "id": "flight_controls",
+   "start": "36:20",
+   "start_seconds": 2180,
+   "title": "Cyclic, collective, servo, thanh đẩy"
+  },
+  {
+   "id": "tail_rotor",
+   "start": "42:40",
+   "start_seconds": 2560,
+   "title": "Pedal, điều khiển và khí động tail rotor"
+  },
+  {
+   "id": "cockpit",
+   "start": "48:30",
+   "start_seconds": 2910,
+   "title": "Cockpit, màn hình, công tắc"
+  },
+  {
+   "id": "recap",
+   "start": "54:40",
+   "start_seconds": 3280,
+   "title": "Ghép lại toàn cảnh, credits"
+  }
+ ],
+ "palette": [
+  {
+   "role": "background",
+   "meaning": "Nền xám phòng studio",
+   "hex": "#52575a",
+   "sampled_at": "29:40"
+  },
+  {
+   "role": "structure_controls",
+   "meaning": "Khung, thanh điều khiển (vàng chanh)",
+   "hex": "#aeb968",
+   "sampled_at": "40:00"
+  },
+  {
+   "role": "airflow",
+   "meaning": "Mũi tên khí, gió",
+   "hex": "#94c5f0",
+   "sampled_at": "45:50"
+  },
+  {
+   "role": "outer_ring",
+   "meaning": "Vòng ngoài sprag",
+   "hex": "#49b6b0",
+   "sampled_at": "13:20"
+  },
+  {
+   "role": "outer_arrow",
+   "meaning": "Mũi tên vòng ngoài sprag",
+   "hex": "#70ffff",
+   "sampled_at": "13:20"
+  },
+  {
+   "role": "inner_arrow",
+   "meaning": "Mũi tên vòng trong sprag",
+   "hex": "#f27107",
+   "sampled_at": "13:20"
+  },
+  {
+   "role": "force",
+   "meaning": "Mũi tên lực",
+   "hex": "#d51630",
+   "sampled_at": "47:00"
+  },
+  {
+   "role": "balanced_lift",
+   "meaning": "Mũi tên lift cân bằng",
+   "hex": "#74fe50",
+   "sampled_at": "27:00"
+  },
+  {
+   "role": "phase_sector",
+   "meaning": "Cung phase lag",
+   "hex": "#413eae",
+   "sampled_at": "28:10"
+  },
+  {
+   "role": "fuselage",
+   "meaning": "Vỏ sơn đỏ",
+   "hex": "#d2294f",
+   "sampled_at": "2:20"
+  }
+ ],
+ "keyframes": [
+  {
+   "id": 1,
+   "file": "keyframes/01_t00m00s_title_front.jpg",
+   "time": "0:00",
+   "seconds": 0,
+   "section": "intro",
+   "description": "Nhìn chính diện, nền núi tuyết, title trắng",
+   "tags": [
+    "environment",
+    "title"
+   ],
+   "full_frame": "t00m00s.jpg",
+   "sheet": "sheets/s01.jpg",
+   "sheet_cell": [
+    1,
+    1
+   ]
+  },
+  {
+   "id": 2,
+   "file": "keyframes/02_t00m10s_xray_flight.jpg",
+   "time": "0:10",
+   "seconds": 10,
+   "section": "intro",
+   "description": "Máy bay đang bay, vỏ trong suốt lộ khung vàng chanh",
+   "tags": [
+    "environment",
+    "xray"
+   ],
+   "full_frame": "t00m10s.jpg",
+   "sheet": "sheets/s01.jpg",
+   "sheet_cell": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": 3,
+   "file": "keyframes/03_t00m50s_xray_top_34.jpg",
+   "time": "0:50",
+   "seconds": 50,
+   "section": "intro",
+   "description": "Toàn máy bay X-ray nhìn từ trên, blade sọc đỏ trắng",
+   "tags": [
+    "xray",
+    "full"
+   ],
+   "full_frame": "t00m50s.jpg",
+   "sheet": "sheets/s01.jpg",
+   "sheet_cell": [
+    2,
+    3
+   ]
+  },
+  {
+   "id": 4,
+   "file": "keyframes/04_t01m20s_engine_solid.jpg",
+   "time": "1:20",
+   "seconds": 80,
+   "section": "intro",
+   "description": "Động cơ vật liệu đặc trong khoang X-ray, label turboshaft engine",
+   "tags": [
+    "materials",
+    "label"
+   ],
+   "full_frame": "t01m20s.jpg",
+   "sheet": "sheets/s01.jpg",
+   "sheet_cell": [
+    3,
+    3
+   ]
+  },
+  {
+   "id": 5,
+   "file": "keyframes/05_t01m30s_engine_xray_fire.jpg",
+   "time": "1:30",
+   "seconds": 90,
+   "section": "intro",
+   "description": "Động cơ X-ray, khí xanh và lửa đỏ cam",
+   "tags": [
+    "xray",
+    "flow"
+   ],
+   "full_frame": "t01m30s.jpg",
+   "sheet": "sheets/s01.jpg",
+   "sheet_cell": [
+    4,
+    1
+   ]
+  },
+  {
+   "id": 6,
+   "file": "keyframes/06_t02m10s_exterior_side.jpg",
+   "time": "2:10",
+   "seconds": 130,
+   "section": "exterior",
+   "description": "Vỏ sơn đỏ đặc, label có hai đường chỉ đỏ",
+   "tags": [
+    "materials",
+    "label"
+   ],
+   "full_frame": "t02m10s.jpg",
+   "sheet": "sheets/s02.jpg",
+   "sheet_cell": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": 7,
+   "file": "keyframes/07_t02m20s_exterior_34.jpg",
+   "time": "2:20",
+   "seconds": 140,
+   "section": "exterior",
+   "description": "Ngoại thất 3/4 trên nền xám có bóng đổ",
+   "tags": [
+    "full",
+    "background"
+   ],
+   "full_frame": "t02m20s.jpg",
+   "sheet": "sheets/s02.jpg",
+   "sheet_cell": [
+    1,
+    3
+   ]
+  },
+  {
+   "id": 8,
+   "file": "keyframes/08_t03m00s_flight_mountain.jpg",
+   "time": "3:00",
+   "seconds": 180,
+   "section": "exterior",
+   "description": "Bay ngang nền núi, motion blur rotor",
+   "tags": [
+    "environment",
+    "motion_blur"
+   ],
+   "full_frame": "t03m00s.jpg",
+   "sheet": "sheets/s02.jpg",
+   "sheet_cell": [
+    3,
+    1
+   ]
+  },
+  {
+   "id": 9,
+   "file": "keyframes/09_t03m30s_cabin_frame.jpg",
+   "time": "3:30",
+   "seconds": 210,
+   "section": "airframe",
+   "description": "Khung cabin vàng chanh, vỏ kim loại",
+   "tags": [
+    "structure"
+   ],
+   "full_frame": "t03m30s.jpg",
+   "sheet": "sheets/s02.jpg",
+   "sheet_cell": [
+    4,
+    1
+   ]
+  },
+  {
+   "id": 10,
+   "file": "keyframes/10_t03m50s_tailboom_frame.jpg",
+   "time": "3:50",
+   "seconds": 230,
+   "section": "airframe",
+   "description": "Khung vòng trong tail boom, vỏ glass",
+   "tags": [
+    "structure",
+    "xray"
+   ],
+   "full_frame": "t03m50s.jpg",
+   "sheet": "sheets/s02.jpg",
+   "sheet_cell": [
+    4,
+    3
+   ]
+  },
+  {
+   "id": 11,
+   "file": "keyframes/11_t04m50s_human_scale.jpg",
+   "time": "4:50",
+   "seconds": 290,
+   "section": "engine",
+   "description": "Người bóng đen viền trắng đứng cạnh động cơ để so kích thước",
+   "tags": [
+    "human",
+    "scale"
+   ],
+   "full_frame": "t04m50s.jpg",
+   "sheet": "sheets/s03.jpg",
+   "sheet_cell": [
+    2,
+    3
+   ]
+  },
+  {
+   "id": 12,
+   "file": "keyframes/12_t05m20s_combustion.jpg",
+   "time": "5:20",
+   "seconds": 320,
+   "section": "engine",
+   "description": "Mặt cắt buồng đốt, lửa vàng đỏ, label combustion chamber",
+   "tags": [
+    "cutaway",
+    "flow",
+    "label"
+   ],
+   "full_frame": "t05m20s.jpg",
+   "sheet": "sheets/s03.jpg",
+   "sheet_cell": [
+    3,
+    3
+   ]
+  },
+  {
+   "id": 13,
+   "file": "keyframes/13_t05m40s_air_arrows.jpg",
+   "time": "5:40",
+   "seconds": 340,
+   "section": "engine",
+   "description": "Khí nén dạng khói xanh và mũi tên xanh",
+   "tags": [
+    "flow",
+    "arrows"
+   ],
+   "full_frame": "t05m40s.jpg",
+   "sheet": "sheets/s03.jpg",
+   "sheet_cell": [
+    4,
+    2
+   ]
+  },
+  {
+   "id": 14,
+   "file": "keyframes/14_t07m10s_turbine_stages.jpg",
+   "time": "7:10",
+   "seconds": 430,
+   "section": "engine",
+   "description": "Các tầng turbine tách riêng, lửa phía sau",
+   "tags": [
+    "isolated",
+    "materials"
+   ],
+   "full_frame": "t07m10s.jpg",
+   "sheet": "sheets/s04.jpg",
+   "sheet_cell": [
+    3,
+    2
+   ]
+  },
+  {
+   "id": 15,
+   "file": "keyframes/15_t07m20s_stator_closeup.jpg",
+   "time": "7:20",
+   "seconds": 440,
+   "section": "engine",
+   "description": "Cận cảnh stator, label",
+   "tags": [
+    "closeup",
+    "label"
+   ],
+   "full_frame": "t07m20s.jpg",
+   "sheet": "sheets/s04.jpg",
+   "sheet_cell": [
+    3,
+    3
+   ]
+  },
+  {
+   "id": 16,
+   "file": "keyframes/16_t08m10s_power_turbine.jpg",
+   "time": "8:10",
+   "seconds": 490,
+   "section": "engine",
+   "description": "Power turbine và bánh răng đặc, phần còn lại mờ",
+   "tags": [
+    "ghosting",
+    "label"
+   ],
+   "full_frame": "t08m10s.jpg",
+   "sheet": "sheets/s05.jpg",
+   "sheet_cell": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": 17,
+   "file": "keyframes/17_t08m50s_compressor_air.jpg",
+   "time": "8:50",
+   "seconds": 530,
+   "section": "engine",
+   "description": "Compressor vỏ glass với khí xanh",
+   "tags": [
+    "flow",
+    "xray"
+   ],
+   "full_frame": "t08m50s.jpg",
+   "sheet": "sheets/s05.jpg",
+   "sheet_cell": [
+    2,
+    3
+   ]
+  },
+  {
+   "id": 18,
+   "file": "keyframes/18_t10m00s_reduction_gears.jpg",
+   "time": "10:00",
+   "seconds": 600,
+   "section": "gear_freewheel",
+   "description": "Bộ bánh răng giảm tốc màu nâu thép",
+   "tags": [
+    "gears"
+   ],
+   "full_frame": "t10m00s.jpg",
+   "sheet": "sheets/s06.jpg",
+   "sheet_cell": [
+    1,
+    1
+   ]
+  },
+  {
+   "id": 19,
+   "file": "keyframes/19_t10m30s_drivetrain.jpg",
+   "time": "10:30",
+   "seconds": 630,
+   "section": "gear_freewheel",
+   "description": "Cả hệ truyền động nối main rotor và tail rotor, thân mờ",
+   "tags": [
+    "ghosting",
+    "full"
+   ],
+   "full_frame": "t10m30s.jpg",
+   "sheet": "sheets/s06.jpg",
+   "sheet_cell": [
+    2,
+    1
+   ]
+  },
+  {
+   "id": 20,
+   "file": "keyframes/20_t11m20s_autorotation_path.jpg",
+   "time": "11:20",
+   "seconds": 680,
+   "section": "gear_freewheel",
+   "description": "Đường bay autorotation nét đứt chuyển màu xanh lá, đỏ, cam",
+   "tags": [
+    "diagram",
+    "path"
+   ],
+   "full_frame": "t11m20s.jpg",
+   "sheet": "sheets/s06.jpg",
+   "sheet_cell": [
+    3,
+    3
+   ]
+  },
+  {
+   "id": 21,
+   "file": "keyframes/21_t12m40s_sprag_front.jpg",
+   "time": "12:40",
+   "seconds": 760,
+   "section": "gear_freewheel",
+   "description": "Sprag clutch nhìn thẳng, vòng ngoài cyan, vòng trong cam",
+   "tags": [
+    "diagram",
+    "arrows",
+    "color_code"
+   ],
+   "full_frame": "t12m40s.jpg",
+   "sheet": "sheets/s07.jpg",
+   "sheet_cell": [
+    2,
+    2
+   ]
+  },
+  {
+   "id": 22,
+   "file": "keyframes/22_t13m00s_sprag_closeup.jpg",
+   "time": "13:00",
+   "seconds": 780,
+   "section": "gear_freewheel",
+   "description": "Cận cảnh sprag, label ramped surface",
+   "tags": [
+    "closeup",
+    "label",
+    "arrows"
+   ],
+   "full_frame": "t13m00s.jpg",
+   "sheet": "sheets/s07.jpg",
+   "sheet_cell": [
+    3,
+    1
+   ]
+  },
+  {
+   "id": 23,
+   "file": "keyframes/23_t14m00s_rotor_brake.jpg",
+   "time": "14:00",
+   "seconds": 840,
+   "section": "transmission",
+   "description": "Đĩa phanh rotor với kẹp đỏ",
+   "tags": [
+    "materials"
+   ],
+   "full_frame": "t14m00s.jpg",
+   "sheet": "sheets/s08.jpg",
+   "sheet_cell": [
+    1,
+    1
+   ]
+  },
+  {
+   "id": 24,
+   "file": "keyframes/24_t14m50s_bevel_gear.jpg",
+   "time": "14:50",
+   "seconds": 890,
+   "section": "transmission",
+   "description": "Bevel gear trong vỏ transmission X-ray, vạch đỏ đánh dấu chuyển động",
+   "tags": [
+    "gears",
+    "xray",
+    "motion_mark"
+   ],
+   "full_frame": "t14m50s.jpg",
+   "sheet": "sheets/s08.jpg",
+   "sheet_cell": [
+    2,
+    3
+   ]
+  },
+  {
+   "id": 25,
+   "file": "keyframes/25_t15m00s_planetary.jpg",
+   "time": "15:00",
+   "seconds": 900,
+   "section": "transmission",
+   "description": "Planetary gearset, label",
+   "tags": [
+    "gears",
+    "label"
+   ],
+   "full_frame": "t15m00s.jpg",
+   "sheet": "sheets/s08.jpg",
+   "sheet_cell": [
+    3,
+    1
+   ]
+  },
+  {
+   "id": 26,
+   "file": "keyframes/26_t16m10s_mast_rpm.jpg",
+   "time": "16:10",
+   "seconds": 970,
+   "section": "transmission",
+   "description": "Mast và số liệu 6,300+ rpm > 400 rpm",
+   "tags": [
+    "data_text"
+   ],
+   "full_frame": "t16m10s.jpg",
+   "sheet": "sheets/s09.jpg",
+   "sheet_cell": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": 27,
+   "file": "keyframes/27_t17m40s_flex_connector.jpg",
+   "time": "17:40",
+   "seconds": 1060,
+   "section": "tail_drive",
+   "description": "Flexible connector, kim loại bóng",
+   "tags": [
+    "closeup",
+    "materials",
+    "label"
+   ],
+   "full_frame": "t17m40s.jpg",
+   "sheet": "sheets/s09.jpg",
+   "sheet_cell": [
+    4,
+    2
+   ]
+  },
+  {
+   "id": 28,
+   "file": "keyframes/28_t19m30s_tail_gearbox.jpg",
+   "time": "19:30",
+   "seconds": 1170,
+   "section": "tail_drive",
+   "description": "Gearbox đuôi X-ray, bevel gear",
+   "tags": [
+    "gears",
+    "xray"
+   ],
+   "full_frame": "t19m30s.jpg",
+   "sheet": "sheets/s10.jpg",
+   "sheet_cell": [
+    4,
+    1
+   ]
+  },
+  {
+   "id": 29,
+   "file": "keyframes/29_t20m20s_fuel_tanks.jpg",
+   "time": "20:20",
+   "seconds": 1220,
+   "section": "fuel",
+   "description": "Bình nhiên liệu vàng trong thân mờ",
+   "tags": [
+    "ghosting"
+   ],
+   "full_frame": "t20m20s.jpg",
+   "sheet": "sheets/s11.jpg",
+   "sheet_cell": [
+    1,
+    3
+   ]
+  },
+  {
+   "id": 30,
+   "file": "keyframes/30_t20m50s_rotor_head.jpg",
+   "time": "20:50",
+   "seconds": 1250,
+   "section": "rotor_aero",
+   "description": "Rotor head đầy đủ nhìn từ trên",
+   "tags": [
+    "materials",
+    "detail"
+   ],
+   "full_frame": "t20m50s.jpg",
+   "sheet": "sheets/s11.jpg",
+   "sheet_cell": [
+    2,
+    3
+   ]
+  },
+  {
+   "id": 31,
+   "file": "keyframes/31_t24m10s_flapping.jpg",
+   "time": "24:10",
+   "seconds": 1450,
+   "section": "rotor_aero",
+   "description": "Blade flapping với mũi tên đỏ và vòng ngắm",
+   "tags": [
+    "diagram",
+    "arrows"
+   ],
+   "full_frame": "t24m10s.jpg",
+   "sheet": "sheets/s13.jpg",
+   "sheet_cell": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": 32,
+   "file": "keyframes/32_t25m20s_thrust_vector.jpg",
+   "time": "25:20",
+   "seconds": 1520,
+   "section": "rotor_aero",
+   "description": "Đĩa rotor nghiêng với mũi tên lực lớn",
+   "tags": [
+    "diagram",
+    "arrows"
+   ],
+   "full_frame": "t25m20s.jpg",
+   "sheet": "sheets/s13.jpg",
+   "sheet_cell": [
+    3,
+    3
+   ]
+  },
+  {
+   "id": 33,
+   "file": "keyframes/33_t26m00s_dissymmetry.jpg",
+   "time": "26:00",
+   "seconds": 1560,
+   "section": "rotor_aero",
+   "description": "Trường mũi tên gió xanh, mũi tên quay hồng tím",
+   "tags": [
+    "diagram",
+    "flow",
+    "arrows"
+   ],
+   "full_frame": "t26m00s.jpg",
+   "sheet": "sheets/s14.jpg",
+   "sheet_cell": [
+    1,
+    1
+   ]
+  },
+  {
+   "id": 34,
+   "file": "keyframes/34_t27m10s_lift_balanced.jpg",
+   "time": "27:10",
+   "seconds": 1630,
+   "section": "rotor_aero",
+   "description": "Lift cân bằng, mũi tên xanh lá",
+   "tags": [
+    "diagram",
+    "arrows"
+   ],
+   "full_frame": "t27m10s.jpg",
+   "sheet": "sheets/s14.jpg",
+   "sheet_cell": [
+    3,
+    2
+   ]
+  },
+  {
+   "id": 35,
+   "file": "keyframes/35_t27m50s_phase_lag.jpg",
+   "time": "27:50",
+   "seconds": 1670,
+   "section": "rotor_aero",
+   "description": "Cung quạt xanh đậm, hai label max pitch và max flapping",
+   "tags": [
+    "diagram",
+    "label"
+   ],
+   "full_frame": "t27m50s.jpg",
+   "sheet": "sheets/s14.jpg",
+   "sheet_cell": [
+    4,
+    3
+   ]
+  },
+  {
+   "id": 36,
+   "file": "keyframes/36_t29m10s_hub_plates.jpg",
+   "time": "29:10",
+   "seconds": 1750,
+   "section": "rotor_hub",
+   "description": "Upper plate và lower plate đặc, phần còn lại mờ",
+   "tags": [
+    "ghosting",
+    "label"
+   ],
+   "full_frame": "t29m10s.jpg",
+   "sheet": "sheets/s15.jpg",
+   "sheet_cell": [
+    3,
+    2
+   ]
+  },
+  {
+   "id": 37,
+   "file": "keyframes/37_t30m30s_pitch_horn.jpg",
+   "time": "30:30",
+   "seconds": 1830,
+   "section": "rotor_hub",
+   "description": "Pitch horn tách riêng, label",
+   "tags": [
+    "isolated",
+    "label"
+   ],
+   "full_frame": "t30m30s.jpg",
+   "sheet": "sheets/s16.jpg",
+   "sheet_cell": [
+    2,
+    1
+   ]
+  },
+  {
+   "id": 38,
+   "file": "keyframes/38_t31m10s_yoke.jpg",
+   "time": "31:10",
+   "seconds": 1870,
+   "section": "rotor_hub",
+   "description": "Yoke chữ thập vàng nâu với một blade grip",
+   "tags": [
+    "isolated",
+    "materials"
+   ],
+   "full_frame": "t31m10s.jpg",
+   "sheet": "sheets/s16.jpg",
+   "sheet_cell": [
+    3,
+    2
+   ]
+  },
+  {
+   "id": 39,
+   "file": "keyframes/39_t32m00s_blade_section.jpg",
+   "time": "32:00",
+   "seconds": 1920,
+   "section": "rotor_hub",
+   "description": "Mặt cắt blade, lõi tổ ong và spar rỗng",
+   "tags": [
+    "cutaway"
+   ],
+   "full_frame": "t32m00s.jpg",
+   "sheet": "sheets/s17.jpg",
+   "sheet_cell": [
+    1,
+    1
+   ]
+  },
+  {
+   "id": 40,
+   "file": "keyframes/40_t33m10s_swashplate_full.jpg",
+   "time": "33:10",
+   "seconds": 1990,
+   "section": "swashplate",
+   "description": "Swashplate, pitch link, hub",
+   "tags": [
+    "detail"
+   ],
+   "full_frame": "t33m10s.jpg",
+   "sheet": "sheets/s17.jpg",
+   "sheet_cell": [
+    3,
+    2
+   ]
+  },
+  {
+   "id": 41,
+   "file": "keyframes/41_t33m30s_swashplate_label.jpg",
+   "time": "33:30",
+   "seconds": 2010,
+   "section": "swashplate",
+   "description": "Swashplate assembly, pitch link mờ",
+   "tags": [
+    "ghosting",
+    "label"
+   ],
+   "full_frame": "t33m30s.jpg",
+   "sheet": "sheets/s17.jpg",
+   "sheet_cell": [
+    4,
+    1
+   ]
+  },
+  {
+   "id": 42,
+   "file": "keyframes/42_t34m20s_swashplate_xray.jpg",
+   "time": "34:20",
+   "seconds": 2060,
+   "section": "swashplate",
+   "description": "Bearing và khớp cầu bên trong swashplate",
+   "tags": [
+    "xray"
+   ],
+   "full_frame": "t34m20s.jpg",
+   "sheet": "sheets/s18.jpg",
+   "sheet_cell": [
+    1,
+    3
+   ]
+  },
+  {
+   "id": 43,
+   "file": "keyframes/43_t36m50s_control_tubes.jpg",
+   "time": "36:50",
+   "seconds": 2210,
+   "section": "flight_controls",
+   "description": "Thanh điều khiển vàng nối vào swashplate, label",
+   "tags": [
+    "detail",
+    "label"
+   ],
+   "full_frame": "t36m50s.jpg",
+   "sheet": "sheets/s19.jpg",
+   "sheet_cell": [
+    2,
+    3
+   ]
+  },
+  {
+   "id": 44,
+   "file": "keyframes/44_t38m00s_servos.jpg",
+   "time": "38:00",
+   "seconds": 2280,
+   "section": "flight_controls",
+   "description": "Ba servo thuỷ lực, label",
+   "tags": [
+    "detail",
+    "label"
+   ],
+   "full_frame": "t38m00s.jpg",
+   "sheet": "sheets/s20.jpg",
+   "sheet_cell": [
+    1,
+    1
+   ]
+  },
+  {
+   "id": 45,
+   "file": "keyframes/45_t39m50s_mixer_labels.jpg",
+   "time": "39:50",
+   "seconds": 2390,
+   "section": "flight_controls",
+   "description": "Mixer lever với ba label cùng lúc",
+   "tags": [
+    "label",
+    "layout"
+   ],
+   "full_frame": "t39m50s.jpg",
+   "sheet": "sheets/s20.jpg",
+   "sheet_cell": [
+    4,
+    3
+   ]
+  },
+  {
+   "id": 46,
+   "file": "keyframes/46_t40m30s_pilot_outline.jpg",
+   "time": "40:30",
+   "seconds": 2430,
+   "section": "flight_controls",
+   "description": "Phi công dạng nét trắng, cần lái đặc",
+   "tags": [
+    "human",
+    "ghosting"
+   ],
+   "full_frame": "t40m30s.jpg",
+   "sheet": "sheets/s21.jpg",
+   "sheet_cell": [
+    2,
+    1
+   ]
+  },
+  {
+   "id": 47,
+   "file": "keyframes/47_t43m00s_pedals.jpg",
+   "time": "43:00",
+   "seconds": 2580,
+   "section": "tail_rotor",
+   "description": "Cụm pedal và thanh đẩy",
+   "tags": [
+    "isolated"
+   ],
+   "full_frame": "t43m00s.jpg",
+   "sheet": "sheets/s22.jpg",
+   "sheet_cell": [
+    3,
+    1
+   ]
+  },
+  {
+   "id": 48,
+   "file": "keyframes/48_t44m40s_tail_pitch_tube.jpg",
+   "time": "44:40",
+   "seconds": 2680,
+   "section": "tail_rotor",
+   "description": "Pitch control tube trong trục tail rotor",
+   "tags": [
+    "xray",
+    "label"
+   ],
+   "full_frame": "t44m40s.jpg",
+   "sheet": "sheets/s23.jpg",
+   "sheet_cell": [
+    2,
+    2
+   ]
+  },
+  {
+   "id": 49,
+   "file": "keyframes/49_t45m50s_tail_airflow.jpg",
+   "time": "45:50",
+   "seconds": 2750,
+   "section": "tail_rotor",
+   "description": "Tail rotor trong trường gió xanh",
+   "tags": [
+    "diagram",
+    "flow"
+   ],
+   "full_frame": "t45m50s.jpg",
+   "sheet": "sheets/s23.jpg",
+   "sheet_cell": [
+    4,
+    3
+   ]
+  },
+  {
+   "id": 50,
+   "file": "keyframes/50_t48m50s_cockpit.jpg",
+   "time": "48:50",
+   "seconds": 2930,
+   "section": "cockpit",
+   "description": "Bảng điều khiển, cảnh núi ngoài kính",
+   "tags": [
+    "cockpit",
+    "environment"
+   ],
+   "full_frame": "t48m50s.jpg",
+   "sheet": "sheets/s25.jpg",
+   "sheet_cell": [
+    2,
+    3
+   ]
+  },
+  {
+   "id": 51,
+   "file": "keyframes/51_t49m40s_pfd_closeup.jpg",
+   "time": "49:40",
+   "seconds": 2980,
+   "section": "cockpit",
+   "description": "Cận cảnh màn hình bay",
+   "tags": [
+    "cockpit",
+    "ui"
+   ],
+   "full_frame": "t49m40s.jpg",
+   "sheet": "sheets/s25.jpg",
+   "sheet_cell": [
+    4,
+    2
+   ]
+  },
+  {
+   "id": 52,
+   "file": "keyframes/52_t53m10s_cockpit_front.jpg",
+   "time": "53:10",
+   "seconds": 3190,
+   "section": "cockpit",
+   "description": "Cockpit đối xứng nhìn thẳng",
+   "tags": [
+    "cockpit",
+    "layout"
+   ],
+   "full_frame": "t53m10s.jpg",
+   "sheet": "sheets/s27.jpg",
+   "sheet_cell": [
+    3,
+    2
+   ]
+  },
+  {
+   "id": 53,
+   "file": "keyframes/53_t55m00s_recap_xray.jpg",
+   "time": "55:00",
+   "seconds": 3300,
+   "section": "recap",
+   "description": "Toàn máy bay X-ray, đủ mọi hệ thống",
+   "tags": [
+    "xray",
+    "full"
+   ],
+   "full_frame": "t55m00s.jpg",
+   "sheet": "sheets/s28.jpg",
+   "sheet_cell": [
+    3,
+    1
+   ]
+  }
+ ],
+ "all_frames": {
+  "archive": "all_frames.zip",
+  "count": 333,
+  "naming": "tMMmSSs.jpg"
+ }
+}
